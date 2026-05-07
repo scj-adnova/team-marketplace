@@ -1,0 +1,13 @@
+{
+  "name": "team-marketplace",
+  "owner": {
+    "name": "Workshop Team"
+  },
+  "plugins": [
+    {
+      "name": "team-marketplace",
+      "source": "./team-marketplace",
+      "description": "Shared team tools for code quality"
+    }
+  ]
+}

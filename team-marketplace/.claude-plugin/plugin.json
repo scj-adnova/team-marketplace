@@ -1,0 +1,33 @@
+{
+  "name": "team-marketplace",
+  "version": "1.0.0",
+  "description": "Shared team tools – workflow agents, skills, hooks and commands",
+  "agents": [
+    "./agents/fullstack-dev.md",
+    "./agents/architekt.md",
+    "./agents/code-reviewer.md",
+    "./agents/pentester.md"
+  ],
+  "skills": [
+    "./skills/workflow.md",
+    "./skills/code-review.md"
+  ],
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./hooks/after-edit.sh"
+          }
+        ]
+      }
+    ]
+  },
+  "commands": [
+    "./commands/workflow.md",
+    "./commands/review.md",
+    "./commands/commit.md"
+  ]
+}
