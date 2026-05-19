@@ -9,8 +9,8 @@
     "./agents/pentester.md"
   ],
   "skills": [
-    "./skills/workflow.md",
-    "./skills/code-review.md"
+    "./skills/workflow",
+    "./skills/code-review"
   ],
   "hooks": {
     "PostToolUse": [
